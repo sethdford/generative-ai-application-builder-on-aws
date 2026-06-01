@@ -2,7 +2,7 @@
   "name": "gen-ai-app-builder-on-aws-ui-chat",
   "version": "2.1.4",
   "dependencies": {
-    "@aws-amplify/ui-react": "^5.3.3",
+    "@aws-amplify/ui-react": "^6.15.4",
     "@cloudscape-design/components": "^3.0.696",
     "@cloudscape-design/global-styles": "^1.0.31",
     "@tabler/icons-react": "^3.11.0",
@@ -13,7 +13,7 @@
     "remark-gfm": "^4.0.0",
     "remark-math": "^6.0.0",
     "tailwindcss": "^3.4.7",
-    "uuid": "^9.0.1"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
@@ -30,9 +30,9 @@
     "jsdom": "^24.1.1",
     "mock-socket": "^9.3.1",
     "react-test-renderer": "^18.3.1",
-    "vite": "^5.3.5",
+    "vite": "^6.4.2",
     "vite-tsconfig-paths": "^4.3.2",
-    "vitest": "^1.6.1"
+    "vitest": "^4.1.0"
   },
   "scripts": {
     "start": "vite",
